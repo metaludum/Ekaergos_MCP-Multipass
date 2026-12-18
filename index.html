@@ -1,95 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-<h1>Ekaergos</h1>
-
-<p>
- <h4>
-Your queries, suggestions and comments are always welcome; please contact l.torrao@ekaergos.com
- </h4>
-</p>
-
-<h1>Privacy Policy</h1>
-
-<p>
-<h4>Privacy policy</h4>
-This privacy policy ("Policy") describes how MCP-Multipass add-in Developer ("MCP-Multipass add-in Developer", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide in the MCP-Multipass add-in and any of its products or services (collectively, "MCP-Multipass add-in" or "Services"). It also describes the choices available to you regarding our use of your Personal Information and how you can access and update this information. This Policy does not apply to the practices of companies that we do not own or control, or to individuals that we do not employ or manage.
-</p>
- 
-<p>
-<h4>Automatic collection of information</h4>
-When you open the MCP-Multipass add-in, we do not record any sort of information.
-</p>
-
-<p>
-<h4>Collection of personal information</h4>
-When you visit the MCP-Multipass add-in or use any of the MCP-Multipass add-in's features you must not tell us who you are or reveal any information by which someone could identify you as a specific, identifiable individual. We do not receive and store any information. Users who are uncertain about this are welcome to contact us.
-</p>
-
-<p>
-<h4>Use and processing of collected information</h4>
-We do not collect from you any information.
-</p>
-
-<p>
-<h4>Information transfer and storage</h4>
-We do not transfer or store any information.
-</p>
-
-<p>
-<h4>The rights of users</h4>
-The MCP-Multipass add-in does not record any sort of information. Users who are uncertain about this are welcome to contact us.
-</p>
-
-<p>
-<h4>How to exercise these rights</h4>
-Any requests to exercise User rights can be directed to the Owner through the contact details provided in this document. These requests can be exercised free of charge and will be addressed by the Owner as early as possible.
-</p>
-
-<p>
-<h4>Privacy of children</h4>
-We recognize the need to provide further privacy protections with respect to Personal Information we may collect from children and take many special precautions to protect the privacy of children. We do not require any Personal Information from them at any time. We encourage children to consult with their parents before submitting any information to any MCP-Multipass add-in. We believe parents should be involved in the online activities of their children and suggest that parents do their best to provide their children with a safe and friendly online environment.
-</p>
-
-<p>
-<h4>Links to other MCP-Multipass Add-ins</h4>
-Our MCP-Multipass add-in does not contain links to other MCP-Multipass add-ins.
-</p>
-
-<p>
-<h4>Information security</h4>
-We do not collect any information.
-</p>
-
-<p>
-<h4>Data breach</h4>
-We do not collect any information. In the event we become aware that the security of the MCP-Multipass add-in has been compromised as a result of external activity, including, but not limited to, security attacks or fraud, we reserve the right to take reasonably appropriate measures, including, but not limited to, investigation and reporting, as well as notification to and cooperation with law enforcement authorities. We will make reasonable efforts to notify affected individuals if we believe that there is a reasonable risk of harm to the user as a result of any breach or if notice is otherwise required by law. When we do, we will post a notice in the MCP-Multipass add-in.
-</p>
-
-<p>
-<h4>Changes and amendments</h4>
-We may update this Privacy Policy from time to time in our discretion and will notify you of any material changes to the way in which we treat Personal Information. When changes are made, we will revise the updated date at the bottom of this page. Any updated version of this Privacy Policy will be effective immediately upon the posting of the revised Privacy Policy unless otherwise specified. Your continued use of the MCP-Multipass add-in or Services after the effective date of the revised Privacy Policy (or such other act specified at that time) will constitute your consent to those changes. However, we will not collect Personal Data in a manner materially different than what was stated at the time you started using the MCP-Multipass add-in. Policy was created with WebsitePolicies and edited accordingly to the characteristics of the MCP-Multipass add-in.
-</p>
-
-<p>
-<h4>Acceptance of this policy</h4>
-You acknowledge that you have read this Policy and agree to all its terms and conditions. By using the MCP-Multipass add-in or its Services you agree to be bound by this Policy. If you do not agree to abide by the terms of this Policy, you are not authorized to use or access the MCP-Multipass add-in and its Services.
-</p>
-
-<p>
-<h4>Contacting us</h4>
-If you would like to contact us to understand more about this Policy or wish to contact us concerning any matter relating to individual rights and your Personal Information, you may send an email to l.torrao@ekaergos.com
-</p>
-
-<p>
- <h4>
-Your queries, suggestions and comments are always welcome, please contact l.torrao@ekaergos.com
- </h4>
-</p>
- 
-<p>
-This document was last updated on September 30, 2022
-</p>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy and Terms of Service for Ekaergos MCP-Multipass, including its open-source SDK and optional hosted gateway.">
+  <title>Privacy Policy &amp; Terms of Service | Ekaergos MCP-Multipass</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172433;
+      --muted: #526170;
+      --accent: #145c70;
+      --border: #dce5e9;
+      --paper: #fff;
+      --bg: #f3f6f7;
+      --soft: #edf5f6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.25rem; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .skip { position: absolute; left: 1rem; top: -5rem; padding: .5rem 1rem; background: var(--paper); z-index: 1; }
+    .skip:focus { top: 1rem; }
+    .outer { max-width: 930px; margin: auto; padding: clamp(1rem, 4vw, 2.5rem); }
+    header { padding: .5rem 0 1.65rem; }
+    .brand { display: block; font-size: .92rem; font-weight: 750; color: var(--accent); letter-spacing: .03em; margin-bottom: .65rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -.035em; margin: 0 0 .6rem; }
+    .byline { color: var(--muted); margin: .2rem 0; font-size: .95rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.2rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: .8rem 0; margin-top: 1.25rem; }
+    nav a { font-weight: 650; }
+    article { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: clamp(1.1rem, 4.5vw, 2.5rem); margin: 0 0 1.3rem; }
+    h2 { font-size: 1.8rem; line-height: 1.25; letter-spacing: -.025em; margin: 0 0 1rem; }
+    h3 { font-size: 1.22rem; line-height: 1.35; margin: 1.8rem 0 .55rem; }
+    h4 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+    p { margin: .6rem 0 1rem; }
+    ul { padding-left: 1.4rem; margin: .55rem 0 1rem; }
+    li { padding: .18rem 0; }
+    .notice { background: var(--soft); border-left: 4px solid var(--accent); border-radius: 4px; padding: .9rem 1.05rem; margin: 1rem 0; }
+    .notice p { margin: .2rem 0; }
+    .table-wrap { max-width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin: .7rem 0 1rem; font-size: .96rem; }
+    th, td { padding: .8rem .7rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--soft); font-weight: 700; }
+    caption { font-weight: 650; text-align: left; padding-bottom: .5rem; }
+    footer { color: var(--muted); font-size: .92rem; padding: .5rem 0 1rem; }
+    footer p { margin: .3rem 0; }
+    @media (max-width: 560px) {
+      table { min-width: 540px; }
+      article { border-radius: 8px; }
+    }
+    @media print {
+      body { background: white; font-size: 11pt; }
+      .outer { max-width: none; padding: 0; }
+      article { border: 0; padding: 0; }
+      nav, .skip { display: none; }
+      h2, h3 { break-after: avoid; }
+      #terms { break-before: page; }
+      th, td { padding: .35rem; }
+    }
+  </style>
 </head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<div class="outer">
+  <header>
+    <span class="brand">Ekaergos MCP-Multipass</span>
+    <h1>Privacy Policy &amp; Terms of Service</h1>
+    <p class="byline">Last updated: <time datetime="2026-12-18">18 December 2026</time></p>
+    <p class="byline">Contact: <a href="mailto:l.torrao@ekaergos.com">l.torrao@ekaergos.com</a></p>
+    <nav aria-label="Legal documents">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Service</a>
+      <a href="#contact">Contact &amp; privacy requests</a>
+      <a href="https://github.com/LTorrao/MCP-Multipass">Source code</a>
+    </nav>
+  </header>
+  <main id="content">
+    <article id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <p>This notice explains how Luís Torrão, operating as Ekaergos in Portugal (“Ekaergos”, “we”, “us” or “our”), handles personal data in connection with Ekaergos MCP-Multipass (the “Project”). Ekaergos is the controller for personal data it processes for its own purposes, as described below. You may contact us at <a href="mailto:l.torrao@ekaergos.com">l.torrao@ekaergos.com</a>.</p>
+
+      <div class="notice">
+        <p><strong>Our privacy commitment:</strong> Ekaergos does not retain personal data, authorization tokens, service content or usage logs generated through normal use of MCP-Multipass. We do not collect analytics or telemetry, track users, or use their data for advertising. Technical information necessary to complete your requested connection is processed transiently. Locally stored credentials, independent third-party services and voluntary correspondence are described separately below.</p>
+      </div>
+      <h3 id="privacy-scope">1. Scope and deployment models</h3>
+      <p>Ekaergos MCP-Multipass is an open-source application connectivity framework. It enables websites, applications and games to discover compatible Model Context Protocol (MCP) servers, connect users to services through supported authorization mechanisms, manage authorization tokens, and discover and invoke external tools. A third-party AI model or AI service is not required by the framework.</p>
+      <ul>
+        <li><strong>Public project resources:</strong> our project website, source repository, releases, documentation, and communications sent to Ekaergos.</li>
+        <li><strong>Locally deployed or self-hosted SDK:</strong> software installed or operated by you, your organization, or a developer integrating it into another application. That operator determines the deployment and its data handling.</li>
+        <li><strong>Optional Ekaergos-hosted gateway:</strong> Where available, the gateway facilitates authorized connections without persistently retaining user data. It is distinct from the open-source SDK and is not required to use it.</li>
+      </ul>
+      <p>If a third-party application integrates the SDK, its own privacy notice applies to its use of personal data. Using this software does not, by itself, transmit authorization data or tool traffic to Ekaergos. A hosted deployment, or a deliberate request to an external service, does involve network processing as described below.</p>
+
+      <h3>2. Personal data and where it is processed</h3>
+      <h4>Locally deployed and self-hosted SDK</h4>
+      <p>The SDK may process the following information in your device or the environment operated by your application provider:</p>
+      <ul>
+        <li>Connection configuration, including MCP server addresses, service identifiers, client registration metadata and requested permission scopes.</li>
+        <li>OAuth authorization information, including temporary authorization codes, state values, device authorization data where supported, access tokens, refresh tokens and their expiry information.</li>
+        <li>Session and connection identifiers, tool names, requests, arguments, files or other content included in requests, and responses returned by connected services. These may contain personal data.</li>
+        <li>Local configuration, token vault files and operational or diagnostic logs, depending on the SDK version, platform and application configuration.</li>
+      </ul>
+      <p>Authorization takes place on the relevant authorization provider's interface; you should enter your password only on the legitimate provider's sign-in page. The SDK exchanges supported authorization grants for tokens, stores tokens in the configured environment and transmits them to the intended service as necessary for authorized requests. The web sample keeps its token vault in its locally operated backend rather than in browser storage. Native samples operate their own token vault. Each deployment operator determines who can access that environment and how data and logs are retained.</p>
+      <p>In the standard local/self-hosted architecture, Ekaergos does not receive or centrally store users' OAuth credentials, tokens, service content or tool traffic merely because someone uses the SDK. Exceptions are data you deliberately send to us and data processed through services that Ekaergos actually operates, including any optional hosted gateway once available.</p>
+
+      <h4>Optional hosted gateway</h4>
+      <p>If you use an Ekaergos-operated gateway, it processes information transiently to establish and complete your requested connection or operation, without persistently storing it. Depending on the enabled connection and feature, the information processed may include:</p>
+      <ul>
+        <li>Temporary session or connection identifiers, identity claims if the chosen identity mechanism supplies them, and application and service identifiers.</li>
+        <li>Authorization codes, client registration data and secrets where needed, access and refresh tokens, scopes, token expiry and connection status.</li>
+        <li>MCP requests, tool identifiers, arguments and responses, including personal data or content passed to a connected service if the gateway relays those requests.</li>
+        <li>Network and request information, such as IP addresses and response status, only to the extent necessary to handle and secure requests; Ekaergos does not preserve this information in usage or security logs.</li>
+      </ul>
+      <p>We use authorization credentials solely to establish, maintain or revoke the connection that you or your application has authorized, and to perform the requested operations. Access is limited to the intended resource, subject to the permissions granted by you and the provider. We do not sell personal data, use it for targeted advertising or profiling, collect analytics or telemetry, or use authorization credentials or connected-service content to train AI models.</p>
+      <p>When an organization uses the gateway to process personal data on its behalf, the organization may be the controller and Ekaergos its processor. In that case, the applicable data processing agreement and documented instructions govern that processing; we act as controller for our own security, support and legal administration as applicable.</p>
+
+      <h4>Website, repository and communications</h4>
+      <ul>
+        <li><strong>Website:</strong> this legal page is a static HTML document and does not itself run analytics, advertising scripts, third-party embeds or tracking cookies. Where hosted with GitHub Pages, GitHub logs visitor IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub's Pages documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+        <li><strong>Communications:</strong> when you email us or submit a support or security report, we receive the contact information, message and any attachments or diagnostic details you provide. Do not send passwords, raw tokens, client secrets or unnecessary personal data.</li>
+        <li><strong>Public contributions:</strong> if you open a public GitHub issue, pull request or discussion, your username, contribution and other information you choose to disclose can be publicly visible and retained by GitHub. Some sample applications can create issues using a connected GitHub account; their submissions may likewise be public depending on the destination repository.</li>
+      </ul>
+
+      <h3>3. Purposes and legal bases for Ekaergos' processing</h3>
+      <p>Under the EU General Data Protection Regulation (GDPR), when Ekaergos is the controller, we rely on an appropriate legal basis for each purpose:</p>
+      <div class="table-wrap" role="region" aria-label="Purposes and legal bases" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Purpose</th><th scope="col">Legal basis</th></tr></thead>
+          <tbody>
+            <tr><td>Providing requested hosted connectivity, establishing authorized service connections, maintaining sessions, and carrying out requested tool operations.</td><td>Performance of a contract or steps you request before entering a contract (Article 6(1)(b)), where applicable; otherwise our legitimate interest in providing the requested service (Article 6(1)(f)).</td></tr>
+            <tr><td>Responding to questions, voluntary feedback, technical support and security reports; maintaining project resources.</td><td>Our legitimate interests in supporting, improving and securing the project (Article 6(1)(f)), or contractual necessity where the request concerns a contract.</td></tr>
+            <tr><td>Preventing misuse, investigating incidents, diagnosing operational failures and protecting accounts, credentials and systems.</td><td>Our legitimate interests in service integrity and security (Article 6(1)(f)); legal obligation where applicable (Article 6(1)(c)).</td></tr>
+            <tr><td>Responding to binding legal requests, complying with statutory obligations and handling legal claims.</td><td>Legal obligation (Article 6(1)(c)) or legitimate interests in establishing, exercising or defending legal claims (Article 6(1)(f)).</td></tr>
+            <tr><td>Any optional processing that specifically requires consent.</td><td>Consent (Article 6(1)(a)), obtained separately and withdrawable at any time.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>OAuth authorization is your permission for an application to access a service within the scope granted. It is not automatically consent to unrelated processing under the GDPR. You may refuse a connection or grant fewer permissions where supported; without the information needed for a requested connection, that connection or particular features may not work. Contact enquiries and contributions are voluntary.</p>
+
+      <h3>4. External services and disclosures</h3>
+      <p>When you connect an MCP server, an authorization provider or an external application, the necessary network requests, credentials and requested data are sent to the relevant destination. Providers may receive technical information, your account identity, authorized scopes or the content required to carry out an operation. Their handling of data, retention, permissions and charges are governed by their own notices and terms. Examples supported by the project include <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> and <a href="https://www.notion.com/trust/privacy-policy">Notion</a>.</p>
+      <p>Ekaergos may also disclose personal data, only as needed for the relevant purposes, to authorized project personnel, infrastructure, email, security and support service providers, professional advisers, and competent authorities where legally required. Processor arrangements and appropriate confidentiality and data protection terms apply where required. We do not authorize providers to use Ekaergos-controlled personal data for their own unrelated purposes where they act solely as our processors.</p>
+      <p>Independent hosting, authorization and connected-service providers may process information for their own purposes, including their own security and operational logging, under their respective policies. Ekaergos does not collect or retain such independent providers’ logs.</p>
+
+      <h3>5. Storage and retention</h3>
+      <p>Locally deployed and self-hosted SDK data, including encrypted token vaults, is retained according to the host application's configuration and operator's arrangements. Disconnecting, clearing the vault or deleting local software can remove local credentials; a provider's active authorization grant, data at that provider, or separately retained copies may remain. Revoke the grant directly at the provider when necessary.</p>
+      <p>Ekaergos does not persistently retain data generated by use of the hosted gateway. Authorization codes, access and refresh tokens, session information, tool requests and results, and other operational data are handled temporarily in memory for only as long as needed to provide the requested connection or operation, then discarded. We do not maintain a persistent gateway token vault, user-data database, analytics or telemetry records, usage logs, or backups of that data. Any persistent token storage that is required for reconnection or refresh is the responsibility of the local SDK or independent application operator.</p>
+      <p>If you voluntarily contact us by email, that correspondence is processed separately from the service, only as long as necessary to address your request, or as required by law. Public repository contributions and independent providers’ security logs are subject to their own retention practices. Nothing in this notice prevents the minimum retention specifically required by applicable law.</p>
+
+      <h3>6. International data transfers</h3>
+      <p>External services and infrastructure providers may process information in countries outside the European Economic Area (EEA), including the United States. For example, GitHub publishes details of its international processing and safeguards in its privacy statement. Your chosen providers' terms and safeguards apply to their independent processing.</p>
+      <p>For transfers for which Ekaergos is responsible and to which the GDPR's international-transfer requirements apply, we use a valid transfer mechanism, such as an applicable European Commission adequacy decision or standard contractual clauses with necessary supplementary safeguards. You may contact us to request information about the applicable transfer safeguards, including a copy where appropriate.</p>
+
+      <h3>7. Cookies and local storage</h3>
+      <p>This static legal page does not set cookies or use browser storage. A hosted gateway or host application may use strictly necessary session or security cookies or local storage to maintain a connection and prevent authorization fraud. Ekaergos does not use advertising, analytics or tracking cookies or similar tracking technologies. Third-party sites reached through links or OAuth redirects may have their own cookie notices and settings.</p>
+
+      <h3>8. Security and incidents</h3>
+      <p>The project's security model calls for encrypted token vaults, access controls, token isolation, limited permissions, validation of authorization responses and secure transport for remote connections. SDK implementation and deployment security vary by platform, release, environment and configuration. An integrator must secure its own deployment and keep software current. No system can guarantee complete security.</p>
+      <p>If we experience a personal data breach for which we are responsible, we will assess, contain and investigate it. We will notify the competent supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of a breach when required by Article 33 GDPR. If the breach is likely to present a high risk to affected individuals, we will inform them without undue delay as required by Article 34. Where acting as a processor, we will notify the controller without undue delay.</p>
+
+      <h3>9. Your data protection rights</h3>
+      <p>Subject to the conditions and exceptions in applicable law, you may have the right to:</p>
+      <ul>
+        <li>Obtain access to your personal data and a copy of it.</li>
+        <li>Correct inaccurate data and complete incomplete data.</li>
+        <li>Request erasure of personal data or restriction of its processing.</li>
+        <li>Receive data in a portable format and request its transfer where the law provides for portability.</li>
+        <li>Object to processing based on legitimate interests, and object to direct marketing at any time.</li>
+        <li>Withdraw consent at any time when processing relies on consent, without affecting previous lawful processing.</li>
+        <li>Lodge a complaint with a competent supervisory authority, including Portugal's <a href="https://www.cnpd.pt/cidadaos/participacoes/">Comissão Nacional de Proteção de Dados (CNPD)</a>, or the authority in your place of habitual residence or work or the place of the alleged infringement.</li>
+      </ul>
+      <p>To exercise rights concerning information Ekaergos controls, email <a href="mailto:l.torrao@ekaergos.com">l.torrao@ekaergos.com</a>. We may reasonably verify your identity before disclosing or changing information. We normally respond within one month, with an extension of up to two further months where the GDPR permits, notifying you within the initial month. Requests are generally free, subject to the limited exceptions permitted by law. For data controlled by an independent application operator or external provider, contact that controller; we will assist where required.</p>
+      <p>Disconnect a provider in your application and, where necessary, revoke the application's authorization in that provider's account settings. Revoking a grant does not automatically erase data already received by another party. Ekaergos’s gateway does not retain a persistent copy of your credentials or service data to delete. You may nevertheless contact us about any information we process in connection with your use of the project. Provider-side grants and retained copies must be handled separately.</p>
+
+      <h3>10. Children and automated decisions</h3>
+      <p>The project and gateway are intended for developers, organizations and users who can lawfully use connected services; they are not directed to children. Children should not submit personal information without appropriate authorization or connect services in violation of applicable age restrictions. If we become aware of personal data processed unlawfully in relation to a child, we will take appropriate steps to address it, including deletion where required.</p>
+      <p>The framework supports programmatic tool execution without requiring AI. Ekaergos does not use this functionality to make decisions about individuals based solely on automated processing that produce legal or similarly significant effects. A third-party application or provider may apply its own decision-making processes and must provide any notices required by law.</p>
+
+      <h3>11. Changes to this notice</h3>
+      <p>We may update this notice to reflect changes to deployment, services, data handling or legal requirements. We will revise the update date and provide appropriate notice of material changes before they take effect where required. If a change requires consent, we will obtain that consent separately. Continued use of the project is not, on its own, consent to new processing.</p>
+      <p>For the EU data protection framework, see the <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a>. For questions and rights requests, see <a href="#contact">Contact &amp; privacy requests</a>.</p>
+    </article>
+
+    <article id="terms" aria-labelledby="terms-title">
+      <h2 id="terms-title">Terms of Service</h2>
+      <p>These Terms of Service govern access to the project resources and any gateway services operated by Luís Torrão, operating as Ekaergos in Portugal (“Ekaergos”, “we”, “us”). The open-source SDK is separately licensed as described below. “You” means the individual using the applicable resources or services or the organization on whose behalf that person is authorized to act.</p>
+
+      <h3>1. Service description and eligibility</h3>
+      <p>Ekaergos MCP-Multipass provides software, documentation and examples for MCP service discovery, authorization, token lifecycle management and tool discovery and invocation. It does not itself provide the functionality of the third-party services you connect. Current availability and supported features depend on the released version, platform, deployment and provider. The optional hosted gateway is subject to its availability and any separately disclosed service conditions.</p>
+      <p>Use the project and any hosted service only if you can lawfully enter into the applicable agreement, or have the authorization required by law. If you act for an organization, you must have authority to bind or represent it as applicable. Comply with the age and account requirements of any services you connect.</p>
+
+      <h3>2. Open-source licence and intellectual property</h3>
+      <p>The software in the project's <a href="https://github.com/LTorrao/MCP-Multipass">source repository</a> is made available under the <a href="https://github.com/LTorrao/MCP-Multipass/blob/main/LICENSE">Apache License, Version 2.0</a>, except where a file or component expressly specifies a different licence. The applicable licence controls copying, modification, redistribution and use of that software. Nothing in these Terms restricts rights granted under an applicable open-source licence or adds conditions to exercising those licence rights. If a conflict arises concerning the licensed software, the applicable open-source licence prevails.</p>
+      <p>Third-party components, services, content and trademarks belong to their respective owners and may be subject to separate terms. The Apache licence does not confer general rights to use the project's trademarks or branding beyond the rights specified in the licence or otherwise permitted by law. The project is independent; identifying compatible providers or technologies does not imply affiliation, sponsorship or endorsement.</p>
+      <p>You retain whatever rights you have in the data and content you provide. For an operation you request through an Ekaergos-hosted service, you authorize Ekaergos to process and transmit that data only as necessary to provide the requested operation, subject to the Privacy Policy and applicable law. This does not transfer ownership of your content to Ekaergos.</p>
+
+      <h3>3. Authorization, permissions and external services</h3>
+      <ul>
+        <li>Connect only accounts, resources and services you are authorized to access. Review provider permissions before granting access and grant the least privilege required.</li>
+        <li>Tool calls may read, create, modify, publish, share, transmit or delete external content, or initiate other actions with real-world effects, depending on the tool and granted permissions. Review sensitive or irreversible operations before executing them.</li>
+        <li>Third-party providers operate independently, set their own permissions and terms, and may change or revoke access, impose quotas, charge fees or discontinue services. You are responsible for complying with applicable third-party terms and policies.</li>
+        <li>Disconnecting the SDK or gateway does not necessarily revoke authorization at a third-party provider. Use the provider's revocation settings if necessary. Disconnecting does not reverse completed actions.</li>
+        <li>An MCP access token authorizes access to a resource; it is not, by itself, verified proof of a user's identity for signing into another application. Use appropriate identity mechanisms if you implement authentication.</li>
+      </ul>
+
+      <h3>4. User and integrator responsibilities</h3>
+      <p>When using project resources or a hosted gateway, you must not:</p>
+      <ul>
+        <li>Access another person's account or data without authorization, steal or expose credentials, bypass consent or permission controls, impersonate others, or misuse a connected service.</li>
+        <li>Interfere with service operation, distribute malware, abuse infrastructure, evade rate limits, launch unauthorized security tests or circumvent legitimate security protections.</li>
+        <li>Use the services in a manner that violates applicable law, third-party rights, or any lawful provider restrictions.</li>
+        <li>Provide personal data or other content that you have no lawful right to process or disclose.</li>
+      </ul>
+      <p>Developers who integrate the SDK are responsible for their application's deployment, access control, user notices, lawful data handling, provider registrations, secure credential storage, updates and appropriate user controls for sensitive tool calls. Do not embed private client secrets in publicly distributed software, publish credentials in source code or logs, or treat a resource access token as a general-purpose credential. Assess whether the software is suitable for your use case and maintain appropriate backups and tests. These responsibilities do not transfer Ekaergos' own legal obligations to you.</p>
+
+      <h3>5. Hosted gateway, service availability and fees</h3>
+      <p>The hosted gateway, where available, is optional and processes operational data without persistent retention as described in the Privacy Policy. The open-source SDK is available under its licence without requiring purchase of a hosted gateway subscription. Third-party services may impose their own charges. If Ekaergos offers paid plans, the applicable prices, taxes, payment terms, cancellation and refund conditions, and mandatory pre-contractual information will be disclosed before you conclude a paid agreement. These Terms do not authorize undisclosed charges.</p>
+      <p>We may provide updates, change features or carry out maintenance, and external services or networks may experience interruptions. Beta, sample and experimental releases may contain defects, incomplete features or compatibility limitations. Do not rely on the software as the sole safeguard for safety-critical or other high-risk systems. We will comply with any mandatory service conformity, notice, remedy and update obligations that apply.</p>
+
+      <h3>6. Privacy and data protection</h3>
+      <p>The <a href="#privacy">Privacy Policy</a> describes our own personal data processing and your rights. It is a transparency notice, not a blanket request for consent. An independent integrator is responsible for its own processing; where Ekaergos processes personal data on behalf of an organizational customer, a separate legally compliant data processing agreement will apply where required. You must not use a gateway processing arrangement requiring such an agreement before it is in place.</p>
+
+      <h3>7. Disconnection, suspension and termination</h3>
+      <p>You may stop using project resources or the hosted gateway and disconnect services at any time. To fully revoke a provider's authorization, follow the provider's instructions. You can request deletion of data controlled by Ekaergos as described in the Privacy Policy.</p>
+      <p>We may restrict or suspend access to a hosted service or project-controlled resource where reasonably necessary to address a security threat, fraud, unlawful use, material breach of these Terms or legal obligation, acting proportionately and providing notice and an opportunity to remedy where appropriate and legally permitted. This does not terminate rights granted to you under the open-source licence. Contractual or consumer cancellation, refund and remedy rights remain unaffected.</p>
+
+      <h3>8. Warranties and liability</h3>
+      <p>The open-source software is supplied subject to the warranty and liability provisions in the Apache License 2.0 or any other applicable component licence. To the extent permitted by law, free project resources, demonstrations and experimental features are provided without a promise of uninterrupted operation, suitability for a particular purpose or compatibility with every external service. We do not guarantee that any provider will remain available, or that its tool results will be accurate or suitable for a particular purpose.</p>
+      <p>To the extent permitted by applicable law, Ekaergos is not responsible for independent third-party services' acts or omissions, or for loss caused solely by circumstances outside our reasonable control or your unauthorized or improper use. Nothing in these Terms excludes or limits liability for fraud, intentional misconduct, gross negligence where liability cannot be limited, death or personal injury where exclusion is prohibited, our own applicable data protection obligations, or any other liability that cannot lawfully be excluded or limited. Nothing affects mandatory warranties, conformity requirements, consumer remedies or statutory compensation rights.</p>
+
+      <h3>9. Changes to these Terms</h3>
+      <p>We may update these Terms to reflect new features, legal requirements or changes in how a service is offered. We will publish the revised date and provide reasonable advance notice of material changes where required. Changes will not retroactively alter the terms of a completed transaction or override open-source licence rights. Where required by law or contract, we will obtain acceptance of materially changed terms before they apply, or offer any required cancellation or other remedies.</p>
+
+      <h3>10. Governing law and disputes</h3>
+      <p>These Terms are governed by the laws of Portugal, subject to applicable mandatory rules. Where the law provides otherwise, including mandatory consumer protections and jurisdiction rights in your country of residence, those rights remain intact. We encourage you to contact us first to seek an amicable resolution, without limiting your right to bring a matter before a competent court, supervisory authority or other legally available dispute-resolution body.</p>
+      <p>If any provision is determined to be invalid or unenforceable, the remaining provisions continue to apply to the extent permitted by law.</p>
+    </article>
+    <article id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact &amp; privacy requests</h2>
+      <p><strong>Operator and controller:</strong> Luís Torrão, operating as Ekaergos, Portugal.</p>
+      <p><strong>Email:</strong> <a href="mailto:l.torrao@ekaergos.com">l.torrao@ekaergos.com</a></p>
+      <p>For security reports, do not include live tokens or other secrets in your initial email. For personal data rights requests, please describe the request and relevant connection or service without sending unnecessary sensitive data.</p>
+      <p><strong>Portuguese supervisory authority:</strong> <a href="https://www.cnpd.pt/">Comissão Nacional de Proteção de Dados (CNPD)</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <p>Ekaergos MCP-Multipass · <a href="#top">Back to top</a></p>
+    <p><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms of Service</a> · <a href="https://github.com/LTorrao/MCP-Multipass">GitHub</a></p>
+  </footer>
+</div>
+</body>
 </html>
